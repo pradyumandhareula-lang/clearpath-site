@@ -10,5 +10,5 @@ window.CP = {
   GBP_URL: "https://share.google/elf3JeSeTaLJDxVtR",          /* paste the Google Business Profile link here when you have it */
   REVIEW_URL: "",       /* paste the Google review link here when you have it */
   GA4_ID: "",           /* Google Analytics 4 ID, like G-XXXXXXXXXX */
-  SHEET_WEBHOOK: "",    /* Google Apps Script web-app URL (see SETUP.md) */
+  SHEET_WEBHOOK: "https://script.google.com/macros/s/AKfycbzF7pd5Loi1Ymv8pNILQG5ncKXyM8ilbtvM0_mSSHbw91wc_HJi7IjqkkNjXhKdyXDisA/exec",    /* Google Apps Script web-app URL (see SETUP.md) */
 };
