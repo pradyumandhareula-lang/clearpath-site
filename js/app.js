@@ -41,6 +41,7 @@
     var bl = document.createElement("div"); bl.className = "bl"; bl.style.backgroundImage = "url(images/bg-" + n + ".webp)"; d.appendChild(bl);
     var im = new Image(); im.alt = ""; im.decoding = "async"; im.loading = "lazy"; im.src = "images/bg-" + n + ".webp"; im.width = 1600; im.height = 900; d.appendChild(im); bg.appendChild(d); slides.push(d);
   });
+  slides.forEach(function (d) { var im = d.querySelector("img"); if (im) d.style.setProperty("--u", "url(" + im.src + ")"); });
   var cur = -1;
   function show(i) { if (!slides.length || i === cur) return; i = Math.max(0, Math.min(slides.length - 1, i)); slides.forEach(function (s, k) { s.classList.toggle("on", k === i); }); cur = i; document.body.classList.toggle("bn", slides[i].classList.contains("poster")); $$(".dots i").forEach(function (d, k) { d.classList.toggle("on", k === i); }); }
   show(0);
@@ -65,7 +66,7 @@
     var tick = function () {
       var r = reel.getBoundingClientRect(), span = r.height - window.innerHeight;
       if (r.bottom < 0 || r.top > window.innerHeight) return;
-      if (r.bottom <= window.innerHeight * 0.9) { show(8); return; }
+      if (r.bottom <= window.innerHeight * 0.9) { show(6); return; }
       var p = Math.max(0, Math.min(1, -r.top / span)), n = chaps.length, i = Math.min(n - 1, Math.floor(p * n));
       chaps.forEach(function (c, k) { c.classList.toggle("on", k === i); });
       show(i); placePoster(); rd.forEach(function (d, k) { d.classList.toggle("on", k === i); });
