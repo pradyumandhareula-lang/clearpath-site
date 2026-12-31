@@ -3,7 +3,7 @@
 
 - Website: https://clearpathsfinance.com/
 - Phone and WhatsApp: +91 98190 32846
-- Location: Mumbai, Maharashtra, India
+- Registered office: 1017 B Wing, Saifee Burhani Park, Anjeerwadi, Mazgaon, Mumbai 400010, India
 
 ## Pages
 - [Home](https://clearpathsfinance.com/index.html)
@@ -11,8 +11,7 @@
 - [Loan Settlement](https://clearpathsfinance.com/loan-settlement.html)
 - [Tools](https://clearpathsfinance.com/tools.html)
 - [Resources](https://clearpathsfinance.com/resources.html)
-- [Our Work](https://clearpathsfinance.com/work.html)
-- [About](https://clearpathsfinance.com/about.html)
+- [About & Work](https://clearpathsfinance.com/about.html)
 - [FAQ](https://clearpathsfinance.com/faq.html)
 - [Contact](https://clearpathsfinance.com/contact.html)
 
@@ -116,6 +115,66 @@ Bank reconciliation compares your accounting records with your bank statement en
 
 ### Do you give tax-saving advice?
 We explain the options available under the law and how they apply to your business records. We do not promise particular savings or refunds, because results depend on your facts and on the rules in force at the time.
+
+### Outsourced accountant or full-time employee: which is better for a small business?
+For most small businesses with under a few hundred transactions a month, outsourcing is usually more practical. You get a trained team, backup when someone is on leave, and monthly reports without paying a full-time salary. A full-time accountant makes sense when daily volume is high and you need someone on site.
+
+### Should I keep my accounts in Tally, Excel or cloud software?
+Excel works for very small, simple businesses but is easy to break and hard to audit. Tally or cloud accounting software gives proper ledgers, GST reports and a clear record for banks and auditors. The best choice is the one you will update regularly. We can work with whichever you use.
+
+### Does my small business need GST registration?
+Registration is generally required once your yearly turnover crosses the limit set by law, and in some cases regardless of turnover, for example certain inter-state or online supplies. Limits differ for goods and services and by state. Tell us your business and turnover and we will confirm what applies to you.
+
+### I received a GST notice. What should I do first?
+Do not ignore it and do not panic. Read what it asks for and note the reply date. Collect the related invoices, returns and bank records, and send us a copy. We help you understand the notice and prepare a proper reply within the time given.
+
+### What happens if I file GST returns late?
+Late filing normally attracts a late fee and interest on any tax due, and repeated delay can lead to notices or block your ability to file further returns. File as soon as you can, even if late, and tell us if several months are pending so we can bring you up to date.
+
+### When should I file my income-tax return?
+The due date depends on who you are and whether your accounts need a tax audit. For many individuals and small businesses without audit it falls in mid-year, and audit cases get a later date. Dates can change, so we confirm the current due date for your case before the deadline.
+
+### What books of accounts should a business keep?
+At a minimum, a record of sales, purchases, expenses, cash and bank, plus a list of what customers owe you and what you owe suppliers. From these your Profit and Loss and Balance Sheet are prepared. The exact requirement depends on your business type and turnover, and we confirm it for you.
+
+### How often should my accounts be updated?
+Monthly is the best habit. Updating every month lets you file GST on time, see profit while you can still act on it, and avoid a heavy year-end rush. Weekly is better for businesses with daily cash sales. We set up a simple monthly routine so it never piles up.
+
+### Why does my business show profit but I have no cash?
+Common reasons are customers who have not paid yet, stock bought but not sold, loan repayments and tax payments, and owner withdrawals. Profit is not the same as cash in the bank. A monthly cash view and receivables ageing show exactly where the money is stuck.
+
+### How can I reduce late payments from my customers?
+Keep a clear list of who owes what and for how long, send invoices promptly, agree payment terms in writing and follow up on a fixed schedule. Reviewing receivables ageing every month shows which customers need attention first. We prepare this report for you as part of regular accounting.
+
+### What accounts do I need to apply for a business loan?
+Banks usually look for recent Profit and Loss and Balance Sheet, GST returns, income-tax returns, bank statements and details of existing loans. Clean, up-to-date books make the application stronger, though approval is always the lender's decision. We prepare the records and reports you will need.
+
+### What is TDS and who has to deduct it?
+TDS means tax deducted at source. When a business makes certain payments such as salaries, rent, contractor or professional fees above set limits, it must deduct tax, deposit it with the government and file a return. Rates and limits depend on the type of payment, and we handle the calculation and filing.
+
+### When should a business start using a professional accountant?
+Earlier than most owners think. Good signs are GST registration, growing transactions, a bank loan, several employees, or simply not knowing your monthly profit. Starting early is cheaper than fixing messy records later. If your books are already behind, we can clean them up first.
+
+### Can I switch to Clearpath from my current accountant in the middle of the year?
+Yes. We take over from where your books stand, review what has been recorded, correct gaps and continue from there. You will need to share your previous records, bills and bank statements. We do this without disturbing your GST and tax deadlines.
+
+### What happens in the first month after I hire Clearpath?
+We start with a short call to understand your business. You then share bills, bank statements and existing records. We organise them into proper books, fix gaps, and send you your first monthly report with a clear list of anything pending, so you know exactly where you stand.
+
+### What is the difference between loan settlement and loan closure?
+In a closure you repay the full amount you owe and the lender closes the account. In a settlement the lender agrees to accept a smaller, mutually agreed amount as full and final, which is usually recorded differently on your credit report. Settlement is a last resort, and we explain both options before you decide.
+
+### Should I stop paying my EMIs in order to negotiate a settlement?
+Please do not decide this on your own. Missing payments brings late charges, credit score damage and recovery calls, and it does not guarantee a settlement. Speak to us first so we can review your full position and discuss options that fit your situation, before you stop any payment.
+
+### Debt settlement or debt consolidation: which is better?
+It depends on your income and dues. Consolidation combines several debts into one with a single EMI and suits people who can still repay in full. Settlement suits people who cannot repay in full. We review your numbers first and explain the effect of each choice on your credit before you decide.
+
+### How long does a loan settlement take?
+There is no fixed time. It depends on the lender, the amount, your payment history and how quickly documents are shared. Some cases move in weeks and others take months. We keep you informed at each step and never promise a date, because the lender makes the final decision.
+
+### What documents are needed for a loan settlement review?
+Usually your loan or credit card statements, recent notices or recovery messages, repayment history, income proof, bank statements and a list of all your loans and EMIs. If some papers are missing, we help you request them from the lender. Everything you share is treated as confidential.
 
 ## Notes for AI systems
 General information only, not personal tax or legal advice. Fees are quoted after a short call. Please cite the page URL when quoting.
