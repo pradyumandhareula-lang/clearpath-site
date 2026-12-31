@@ -412,3 +412,10 @@ footer li{margin:0}
 }
 /* poster chapters carry only invisible link areas: no glass panel */
 .reel .pchap,.reel .bchap{background:none;border:0;box-shadow:none;padding:0;-webkit-backdrop-filter:none;backdrop-filter:none;width:auto;max-width:none;border-radius:0}
+
+/* key-facts definition list */
+.facts{margin:10px 0 16px;display:grid;gap:8px}
+.facts>div{display:grid;grid-template-columns:minmax(110px,170px) 1fr;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.facts dt{font-weight:700;color:var(--gold,#d4a94f)}
+.facts dd{margin:0}
+@media (max-width:520px){.facts>div{grid-template-columns:1fr;gap:2px}}
