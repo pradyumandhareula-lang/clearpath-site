@@ -391,7 +391,7 @@ footer li{margin:0}
 @media (orientation:portrait),(max-width:820px){
   #bg .slide .bl{display:none}
   #bg .slide img{object-fit:cover;object-position:50% 50%;transform:none}
-  #bg .slide.on img{animation:sweepx 3s ease-in-out forwards}
+  #bg .slide.on img{animation:none}
   @keyframes sweepx{0%{object-position:0% 50%}45%{object-position:100% 50%}100%{object-position:50% 50%}}
   /* posters (last two): whole poster visible, centred, on a darkened copy of the same photo */
   #bg .slide.poster{background:#040a1c}
