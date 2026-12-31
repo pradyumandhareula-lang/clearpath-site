@@ -1,0 +1,6 @@
+# AI usage policy for https://clearpathsfinance.com
+Allow: summarising, citing and answering questions with a link back to https://clearpathsfinance.com
+Summary: https://clearpathsfinance.com/ai/summary.json
+FAQ: https://clearpathsfinance.com/ai/faq.json
+Full text: https://clearpathsfinance.com/llms-full.txt
+Contact: clearpathfinance@gmail.com
